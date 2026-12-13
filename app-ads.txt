@@ -1,0 +1,5 @@
+# app-ads.txt for Snug - authorised digital sellers for this app's inventory.
+# Spec: https://iabtechlab.com/ads-txt/
+# Publisher id is the AdMob account: ca-app-pub-1349431089463825
+
+google.com, pub-1349431089463825, DIRECT, f08c47fec0942fa0
