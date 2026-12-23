@@ -43,6 +43,7 @@
         <li><a href="#photos">Your photos and files</a></li>
         <li><a href="#advertising">Advertising</a></li>
         <li><a href="#paying">Paying to remove ads</a></li>
+        <li><a href="#analytics">Analytics</a></li>
         <li><a href="#permissions">Permissions, and why each is asked for</a></li>
         <li><a href="#children">Children</a></li>
         <li><a href="#rights">Your rights</a></li>
@@ -60,7 +61,7 @@
       <h1>Privacy Policy</h1>
       <p class="updated">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 1.8"/></svg>
-        Last updated 18 December 2026
+        Last updated 23 December 2026
       </p>
 
       <div class="callout">
@@ -95,8 +96,9 @@
         </li>
         <li>
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".14"/><path d="m8.2 12.2 2.6 2.6 5-5.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span><strong>No analytics, no crash reporting, no tracking SDKs.</strong> Snug does not
-            measure how you use it.</span>
+          <span><strong>We count how the app is used,</strong> through Mixpanel &mdash; counts and
+            timings only, never your photos, filenames or location. In the EEA and UK this
+            happens only if you agree.</span>
         </li>
       </ul>
 
@@ -168,8 +170,8 @@
       </ul>
       <p>
         Subscriptions are managed for us by <strong>RevenueCat</strong>, a service that checks
-        with Google Play whether a purchase is valid. Besides Google, it is the only third party
-        Snug sends anything to, and only when you buy or restore a subscription.
+        with Google Play whether a purchase is valid. Snug sends it something only when you buy or
+        restore a subscription.
       </p>
       <p>RevenueCat receives:</p>
       <ul>
@@ -185,6 +187,40 @@
       <p>
         Paying removes ads and nothing else. Every tool, preset, batch size and output stays free
         whether you pay or not.
+      </p>
+
+      <h2 id="analytics">Analytics</h2>
+      <p>
+        Snug uses <strong>Mixpanel</strong> to count how the app is used, so we can tell whether
+        people actually finish a resize and which parts are worth improving.
+      </p>
+      <p>What is sent, and nothing else:</p>
+      <ul>
+        <li>that the app was opened;</li>
+        <li>that a job started, and that it finished &mdash; the kind of job, how many photos were
+          in it, roughly how long it took, and a rough band for how much space it saved;</li>
+        <li>that the paywall was shown, and whether a purchase was completed or cancelled, with
+          the name of the plan.</li>
+      </ul>
+      <p>
+        There is no photo, no filename, no file path, no image content and no EXIF data in any of
+        it. The app is built so this cannot drift by accident: every event, and every property an
+        event may carry, is written out in the source code as a fixed list, and anything new has
+        to be added to that list on purpose.
+      </p>
+      <p>
+        Events are tied to a random identifier created when Snug is installed and kept on your
+        phone. Nothing about it is derived from your device, so it identifies an installation
+        rather than a person, and reinstalling the app produces a new one.
+      </p>
+      <p>
+        Mixpanel's location lookup is switched off, so no city, region or country is recorded
+        from your connection. Mixpanel's own handling of data is described in its
+        <a href="https://mixpanel.com/legal/privacy-policy" rel="noopener">privacy policy</a>.
+      </p>
+      <p>
+        In the EEA and the UK, nothing is sent at all unless you agree through the consent form
+        Snug shows the first time it runs.
       </p>
 
       <h2 id="permissions">Permissions, and why each is asked for</h2>
